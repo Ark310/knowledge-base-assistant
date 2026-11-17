@@ -17,6 +17,12 @@
 > 🧭 Part of **Abdul Raqeeb Khatri's portfolio**: [📂 Hub](https://github.com/Ark310/portfolio) · [🌐 Site](https://ark310.github.io) · [💼 Experience](https://github.com/Ark310/experience)
 <!-- showcase:banner:end -->
 
+> **➡️ The enterprise evolution of this project: https://github.com/Ark310/enterprise-knowledge-platform**
+>
+> This desktop assistant (June–July 2026) was the first step. Its scraper was rebuilt as the ingestion stage of
+> [enterprise-knowledge-platform](https://github.com/Ark310/enterprise-knowledge-platform), which moves to PostgreSQL/pgvector,
+> an independent answer verifier and a local web workspace, and carries the enterprise platform design.
+
 ## Overview
 
 A support team had its product knowledge split across two places: a **Confluence help site**
