@@ -311,7 +311,7 @@ Do not editorialise. Do not apologise. Do not speculate. Do not summarise articl
 - [ ] **Step 4: Run the full prompt test file — all PASS**
 
 Run: `scraper\venv\Scripts\python.exe -m pytest Dev/kb_chatbot/tests/test_prompt.py -v`
-Expected: all pass. (`test_system_prompt_locked_text_v23` and `test_system_prompt_demands_completeness` still pass — rules 1–7 and the phrases "Contoso KB articles", "I don't have enough information in the knowledge base", "[Article Title](url)", "ALL relevant", "only use facts from the CONTEXT" are unchanged.)
+Expected: all pass. (`test_system_prompt_locked_text_v23` and `test_system_prompt_demands_completeness` still pass — rules 1–7 and the phrases "Contoso KB articles", "I don't have enough information in the knowledge base", "`[Article Title](url)`", "ALL relevant", "only use facts from the CONTEXT" are unchanged.)
 
 - [ ] **Step 5: Commit**
 

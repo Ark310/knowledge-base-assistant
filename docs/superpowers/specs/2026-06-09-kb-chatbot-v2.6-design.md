@@ -112,7 +112,7 @@ Returns cleaned text. Pure, no I/O. Heavily unit-tested against real samples (`t
 
 - Tickets are normal chunks → retrieval/rerank/new floor apply unchanged.
 - `citations.py`: a chunk with `kind == "ticket"` renders/validates as `[Ticket #<id> · <ProductDisplay>](resolution_url)`. URL-validated against retrieved chunks like any citation; falls back to `url` if `resolution_url` missing.
-- `prompt.py`: context block labels ticket entries distinctly (e.g. `Ticket #75100 · TD Client Server`); add rule: *"CONTEXT may include past support tickets. If one resolved a similar issue, you may present its resolution and cite it as [Ticket #&lt;id&gt;](resolution_url). Never include customer names, emails, phone numbers, or company names — they are not in CONTEXT and must not be invented."*
+- `prompt.py`: context block labels ticket entries distinctly (e.g. `Ticket #75100 · TD Client Server`); add rule: *"CONTEXT may include past support tickets. If one resolved a similar issue, you may present its resolution and cite it as `[Ticket #&lt;id&gt;](resolution_url)`. Never include customer names, emails, phone numbers, or company names — they are not in CONTEXT and must not be invented."*
 
 ### Files
 | File | Change |
